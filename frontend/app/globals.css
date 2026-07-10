@@ -1,0 +1,299 @@
+@import "tailwindcss";
+
+/* ===========================================
+   ROOT VARIABLES
+=========================================== */
+
+:root {
+  --background: #09090b;
+  --background-secondary: #111217;
+  --card: #15161c;
+
+  --border: rgba(255,255,255,.08);
+
+  --primary: #8b5cf6;
+  --primary-hover: #7c3aed;
+
+  --text: #ffffff;
+  --text-secondary: #b7b7c6;
+  --muted: #8c8d98;
+}
+
+/* ===========================================
+   RESET
+=========================================== */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  padding:10px;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:var(--background);
+  color:var(--text);
+  overflow-x:hidden;
+  font-family:var(--font-inter);
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+/* ===========================================
+   TYPOGRAPHY
+=========================================== */
+
+.heading-font{
+  font-family:var(--font-cormorant);
+}
+
+.text-muted{
+  color:var(--muted);
+}
+
+.text-secondary{
+  color:var(--text-secondary);
+}
+
+/* ===========================================
+   BUTTONS
+=========================================== */
+
+.primary-btn{
+
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+
+  background:var(--primary);
+
+  color:white;
+
+  height:58px;
+
+  padding:0 42px;
+
+  border-radius:12px;
+
+  font-weight:600;
+
+  transition:.3s ease;
+
+}
+
+.primary-btn:hover{
+
+  background:var(--primary-hover);
+
+  box-shadow:0 0 30px rgba(139,92,246,.35);
+
+}
+
+.secondary-btn{
+
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+
+  height:58px;
+
+  padding:0 42px;
+
+  border-radius:12px;
+
+  border:1px solid rgba(139,92,246,.35);
+
+  transition:.3s ease;
+
+}
+
+.secondary-btn:hover{
+
+  background:rgba(139,92,246,.08);
+
+  border-color:#8b5cf6;
+
+}
+
+/* ===========================================
+   CONTAINER
+=========================================== */
+
+.container{
+  width:min(1180px,92%);
+  margin:0 auto;
+}
+
+/* ===========================================
+   BACKGROUND GRID
+=========================================== */
+
+.grid-background{
+
+  position:relative;
+
+  min-height:100vh;
+
+  overflow:hidden;
+
+  background:#09090b;
+
+}
+
+.grid-background::before{
+
+  content:"";
+
+  position:absolute;
+
+  inset:0;
+
+  background-image:
+
+  linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),
+
+  linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
+
+  background-size:60px 60px;
+
+  opacity:.45;
+
+}
+
+.grid-background::after{
+
+  content:"";
+
+  position:absolute;
+
+  width:500px;
+
+  height:500px;
+
+  left:50%;
+
+  top:220px;
+
+  transform:translateX(-50%);
+
+  background:radial-gradient(circle,
+  rgba(139,92,246,.20),
+  transparent 72%);
+
+  filter:blur(70px);
+
+}
+
+/* ===========================================
+   SECTION
+=========================================== */
+
+section{
+
+  position:relative;
+
+  z-index:2;
+
+}
+
+/* ===========================================
+   NAVBAR OFFSET
+=========================================== */
+
+.page-top{
+
+  padding-top:82px;
+
+}
+
+/* ===========================================
+   HERO TITLE
+=========================================== */
+
+/* .hero-title{
+
+  font-family:var(--font-cormorant);
+
+  font-size:6.2rem;
+
+  font-weight:700;
+
+  line-height:.95;
+
+  letter-spacing:1px;
+
+} */
+
+/* ===========================================
+   RESPONSIVE
+=========================================== */
+
+@media(max-width:1200px){
+
+.hero-title{
+
+font-size:5.3rem;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero-title{
+
+font-size:3.5rem;
+
+}
+
+.container{
+
+width:94%;
+
+}
+
+.primary-btn,
+.secondary-btn{
+
+width:100%;
+
+}
+
+}
+
+/* Prevent whole page scrolling */
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Next.js root */
+#__next {
+  width: 100%;
+  height: 100%;
+}
+
+/* App root */
+main {
+  height: 100vh;
+  overflow: hidden;
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+}
